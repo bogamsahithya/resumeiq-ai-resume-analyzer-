@@ -1,0 +1,6 @@
+{
+  "name": "ResumeIQ – AI Resume Analyzer",
+  "description": "Upload PDF or DOCX resumes to calculate a 100-point rubric score, map technical and soft skills, match against job descriptions, and generate actionable improvement recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
